@@ -1,28 +1,21 @@
-# Денис Никишин · Инженер АСУ ТП
+# Denis Nikishin · Industrial Automation Engineer
 
-**Industrial Automation Engineer** &nbsp; / &nbsp; [English](https://github.com/Dennis15305/Dennis15305/blob/main/EN.md) &nbsp; / &nbsp; [Связаться](mailto:kin15305@gmail.com)
+[Русский](https://github.com/Dennis15305/Dennis15305/blob/main/RU.md) · [Contact](mailto:kin15305@gmail.com)
 
-Работаю на производстве гофрокартона. Разрабатываю системы учёта от подключения энкодеров и программирования ПЛК до экранов оператора и отчётов в SQL Server.
+I build production tracking systems for corrugated board lines. My work spans encoder wiring, PLC programming, operator interfaces and SQL reporting.
 
-## [Сколько бумаги ушло на заказ?](https://github.com/Dennis15305/CBPL-RMMS/blob/main/README_RU.md)
+## [Tracking paper consumption by production order](https://github.com/Dennis15305/CBPL-RMMS)
 
-[![Демонстрация системы учёта расхода бумаги](https://raw.githubusercontent.com/Dennis15305/CBPL-RMMS/main/media/cover.jpg)](https://github.com/Dennis15305/CBPL-RMMS/blob/main/media/demo.mp4)
+[![CBPL-RMMS production line demo](https://raw.githubusercontent.com/Dennis15305/CBPL-RMMS/main/media/cover.jpg)](https://github.com/Dennis15305/CBPL-RMMS/blob/main/media/demo.mp4)
 
-**[▶ Видео с линии · 37 с](https://github.com/Dennis15305/CBPL-RMMS/blob/main/media/demo.mp4)** &nbsp; · &nbsp; [Электросхемы](https://github.com/Dennis15305/CBPL-RMMS/tree/main/02_Electrical) &nbsp; · &nbsp; [Код ПЛК](https://github.com/Dennis15305/CBPL-RMMS/blob/main/03_PLC/Blocks/FB_OrderAccounting.st) &nbsp; · &nbsp; [WinCC](https://github.com/Dennis15305/CBPL-RMMS/tree/main/05_SCADA) &nbsp; · &nbsp; [Сервер](https://github.com/Dennis15305/CBPL-RMMS/tree/main/06_Server)
+[Watch the line in operation · 37 s](https://github.com/Dennis15305/CBPL-RMMS/blob/main/media/demo.mp4) · [Electrical drawings](https://github.com/Dennis15305/CBPL-RMMS/tree/main/02_Electrical) · [WinCC](https://github.com/Dennis15305/CBPL-RMMS/tree/main/05_SCADA) · [PLC logic](https://github.com/Dennis15305/CBPL-RMMS/tree/main/03_PLC) · [Server code](https://github.com/Dennis15305/CBPL-RMMS/tree/main/06_Server)
 
-Один рулон может пройти через несколько заказов. И наоборот, бумага на раскате может закончиться посреди заказа. Поэтому в **CBPL-RMMS** я разделил учёт рулонов и заказов.
+A single roll can span several orders, and operators can splice in a new roll midway through an order. I built separate counters for rolls and orders so that each order captures the paper it actually used.
 
-Пять энкодеров измеряют расход бумаги, шестой — длину готового картона. Когда оператор закрывает заказ на панели Weintek, контроллер сохраняет все шесть показаний. Сервер подтверждает получение только после записи в SQL Server.
+Five encoders track paper consumption and a sixth measures the length of finished board. When the operator closes an order on the Weintek panel, the M241 queues all six readings. The collector acknowledges the event after the SQL Server transaction commits.
 
-## [Модернизация системы учёта метража](https://github.com/Dennis15305/Industrial-Meter-Tracking-System-Modernization)
+## [Modernizing production length tracking](https://github.com/Dennis15305/Industrial-Meter-Tracking-System-Modernization)
 
-Сбор показаний по RS-485 и Modbus RTU, отображение на панели оператора и в WinCC, хранение истории в SQL Server.
+The system collects length readings over Modbus RTU on RS-485, displays live values on operator panels and in WinCC, and stores historical data in SQL Server.
 
-## С чем работаю
-
-| Уровень | Инструменты |
-| --- | --- |
-| Датчики и схемы | Энкодеры, фотоэлектрические датчики, AutoCAD Electrical |
-| ПЛК и связь | Schneider Electric Modicon M241, Structured Text, Modbus TCP и RTU |
-| Панели и диспетчеризация | Weintek, EasyBuilder Pro, Siemens WinCC, VBScript |
-| Сервер и данные | C# · .NET · SQLite · SQL Server |
+**Tools** · AutoCAD Electrical · Modicon M241 · Structured Text · Modbus TCP/RTU · EasyBuilder Pro · WinCC · VBScript · C# · .NET · SQLite · SQL Server
